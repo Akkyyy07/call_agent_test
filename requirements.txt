@@ -1,0 +1,5 @@
+Flask>=3.0,<4
+python-dotenv>=1.0,<2
+openai>=1.50,<3
+twilio>=9.0,<10
+gunicorn>=22,<24
